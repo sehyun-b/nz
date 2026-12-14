@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="ko"><head>
+<html lang="ko">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>복선이와 필수의 뉴질랜드 여행기</title>
@@ -7,10 +8,10 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter & Noto Sans KR -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- Leaflet 지도 라이브러리 -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
     <style>
         :root {
@@ -36,7 +37,6 @@
             overflow-x: hidden;
             -webkit-text-size-adjust: 100%;
         }
-        /* 모바일 파일 뷰어 등에서 Tailwind CDN 지연 시에도 내용이 보이도록 기본 폴백 스타일 */
         .hidden { display: none !important; }
         @media (max-width: 640px) {
             input, select {
@@ -49,8 +49,8 @@
             }
             .mobile-tab-bar button {
                 justify-content: center;
-                padding-left: 0.5rem !important;
-                padding-right: 0.5rem !important;
+                padding-left: 0.45rem !important;
+                padding-right: 0.45rem !important;
                 font-size: 0.78rem !important;
                 white-space: nowrap;
             }
@@ -109,41 +109,41 @@
 
     <!-- 상단 파스텔 헤더 -->
     <header class="theme-header shadow-2xs transition-all duration-300">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7 sm:py-9">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-9">
             <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div>
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white theme-accent-text text-xs font-semibold mb-2.5 border theme-border shadow-2xs">
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
                         <span>NEW ZEALAND TRIP</span>
                     </div>
-                    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight theme-title">
+                    <h1 class="text-xl sm:text-3xl font-extrabold tracking-tight theme-title">
                         복선이와 필수의 뉴질랜드 여행기
                     </h1>
                 </div>
 
                 <!-- 액션 버튼 그룹 -->
                 <div class="flex flex-wrap items-center gap-2 no-print">
-                    <button id="toggleEditBtn" onclick="toggleEditMode()" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/90 hover:bg-white theme-accent-text text-sm font-semibold transition border theme-border shadow-2xs">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path stroke-linecap="round" stroke-linejoin="round" d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+                    <button id="toggleEditBtn" onclick="toggleEditMode()" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 sm:py-2.5 rounded-xl bg-white/90 hover:bg-white theme-accent-text text-xs sm:text-sm font-semibold transition border theme-border shadow-2xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path stroke-linecap="round" stroke-linejoin="round" d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
                         <span id="editBtnText">날짜·시간 수정</span>
                     </button>
-                    <button onclick="copySchedule()" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl theme-btn-primary text-sm font-semibold transition shadow-2xs">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    <button onclick="copySchedule()" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 sm:py-2.5 rounded-xl theme-btn-primary text-xs sm:text-sm font-semibold transition shadow-2xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                         <span>전체 일정 복사</span>
                     </button>
-                    <button onclick="exportUpdatedHtml()" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/90 hover:bg-white theme-accent-text text-sm font-semibold transition border theme-border shadow-2xs" title="수정한 일정과 장소 핀이 내장된 새 HTML 파일로 내려받습니다">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    <button onclick="exportUpdatedHtml()" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 sm:py-2.5 rounded-xl bg-white/90 hover:bg-white theme-accent-text text-xs sm:text-sm font-semibold transition border theme-border shadow-2xs" title="수정한 일정과 장소 핀이 내장된 새 HTML 파일로 내려받습니다">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                         <span>수정본 HTML 저장</span>
                     </button>
-                    <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/90 hover:bg-white theme-accent-text text-sm font-semibold transition border theme-border shadow-2xs">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                    <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 sm:py-2.5 rounded-xl bg-white/90 hover:bg-white theme-accent-text text-xs sm:text-sm font-semibold transition border theme-border shadow-2xs">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
                         <span>인쇄</span>
                     </button>
                 </div>
             </div>
 
             <!-- 핵심 여정 요약 바 -->
-            <div class="mt-6 pt-5 border-t theme-border text-sm">
+            <div class="mt-5 sm:mt-6 pt-4 sm:pt-5 border-t theme-border text-sm">
                 <div class="bg-white/80 backdrop-blur-xs rounded-2xl p-3.5 border theme-border inline-flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 w-full sm:w-auto">
                     <div class="theme-accent-text text-xs font-medium">전체 여행 기간</div>
                     <div class="font-bold text-base sm:text-lg theme-title flex items-center gap-2">
@@ -156,27 +156,27 @@
     </header>
 
     <!-- 메인 컨텐츠 -->
-    <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-8">
 
         <!-- 토스트 알림 메시지 -->
-        <div id="toastBox" class="hidden fixed bottom-6 right-6 z-50 bg-slate-800 text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 text-sm font-medium fade-in">
-            <svg class="w-4 h-4 text-emerald-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        <div id="toastBox" class="hidden fixed bottom-5 left-4 right-4 sm:left-auto sm:right-6 z-50 bg-slate-800 text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 text-sm font-medium fade-in">
+            <svg class="w-4 h-4 text-emerald-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
             <span id="toastText">일정이 클립보드에 복사되었습니다.</span>
         </div>
 
         <!-- 상단 탭 바 -->
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 no-print">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 sm:mb-6 no-print">
             <div class="mobile-tab-bar inline-flex flex-wrap p-1.5 rounded-2xl theme-soft-bg border theme-border self-start gap-1">
                 <button id="tabTimeline" onclick="switchView('timeline')" class="px-4 py-2 rounded-xl text-sm font-bold bg-white theme-accent-text shadow-2xs transition flex items-center gap-1.5">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
                     <span>항공 타임라인</span>
                 </button>
                 <button id="tabTable" onclick="switchView('table')" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-1.5">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line><line x1="9" y1="9" x2="9" y2="21"></line></svg>
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="9" x2="9" y2="21"/></svg>
                     <span>항공 요약 표</span>
                 </button>
                 <button id="tabItinerary" onclick="switchView('itinerary')" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-1.5">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
                     <span>여행 세부 일정</span>
                 </button>
             </div>
@@ -185,18 +185,21 @@
         <!-- 1. 타임라인 카드 뷰 -->
         <div id="timelineView" class="space-y-4"></div>
 
-        <!-- 2. 요약 표 뷰 -->
+        <!-- 2. 요약 표 뷰 (비고 내용이 세로로 길어지지 않도록 가로 너비 확보 및 좌우 스크롤 지원) -->
         <div id="tableView" class="hidden bg-white rounded-2xl shadow-2xs border theme-border overflow-hidden fade-in">
+            <div class="px-4 py-2 bg-sky-50/70 border-b theme-border text-[11px] font-medium theme-accent-text sm:hidden">
+                ← 표를 좌우로 밀어서 전체 정보를 확인하세요 →
+            </div>
             <div class="overflow-x-auto">
-                <table class="w-full text-left border-collapse">
+                <table class="w-full min-w-[860px] text-left border-collapse">
                     <thead>
-                        <tr class="theme-soft-bg border-b theme-border text-xs font-bold theme-accent-text uppercase tracking-wider">
-                            <th class="py-3.5 px-4">구간 / 예약번호</th>
-                            <th class="py-3.5 px-4">편명 / 항공사</th>
-                            <th class="py-3.5 px-4">출발 (일시 / 공항)</th>
-                            <th class="py-3.5 px-4">도착 (일시 / 공항)</th>
-                            <th class="py-3.5 px-4">소요</th>
-                            <th class="py-3.5 px-4">비고</th>
+                        <tr class="theme-soft-bg border-b theme-border text-xs font-bold theme-accent-text uppercase tracking-wider whitespace-nowrap">
+                            <th class="py-3.5 px-4 w-36">구간 / 예약번호</th>
+                            <th class="py-3.5 px-4 w-44">편명 / 항공사</th>
+                            <th class="py-3.5 px-4 w-36">출발 (일시 / 공항)</th>
+                            <th class="py-3.5 px-4 w-36">도착 (일시 / 공항)</th>
+                            <th class="py-3.5 px-4 w-24">소요</th>
+                            <th class="py-3.5 px-4 min-w-[280px]">비고</th>
                         </tr>
                     </thead>
                     <tbody id="tableBody" class="divide-y divide-slate-100 text-sm"></tbody>
@@ -205,13 +208,13 @@
         </div>
 
         <!-- 3. 여행 세부 일정 탭 뷰 -->
-        <div id="itineraryView" class="hidden space-y-5 fade-in">
+        <div id="itineraryView" class="space-y-5 fade-in hidden">
             <!-- 저장된 장소 지도 카드 -->
             <div class="bg-white border theme-border rounded-2xl overflow-hidden shadow-2xs">
                 <div class="p-4 sm:p-5 border-b theme-border flex flex-col lg:flex-row lg:items-center justify-between gap-3">
                     <div>
                         <h2 class="text-base sm:text-lg font-bold theme-title flex items-center gap-2">
-                            <svg class="w-5 h-5 theme-accent-text" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="16" y1="6" x2="16" y2="22"></line></svg>
+                            <svg class="w-5 h-5 theme-accent-text shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
                             <span>내 저장 장소 지도 (뉴질랜드 남섬)</span>
                         </h2>
                         <p class="text-xs text-slate-500 mt-0.5">
@@ -220,7 +223,9 @@
                     </div>
                     <div class="flex flex-wrap items-center gap-2 no-print w-full lg:w-auto">
                         <!-- 날짜 필터 선택 -->
-                        <select id="mapDayFilterSelect" onchange="setMapDayFilter(this.value)" class="w-full sm:w-auto max-w-full px-3 py-1.5 rounded-xl border theme-border bg-white text-xs font-bold theme-title focus:outline-none"><option value="all">전체 저장 장소 보기</option></select>
+                        <select id="mapDayFilterSelect" onchange="setMapDayFilter(this.value)" class="w-full sm:w-auto max-w-full px-3 py-1.5 rounded-xl border theme-border bg-white text-xs font-bold theme-title focus:outline-none">
+                            <option value="all">전체 저장 장소 보기</option>
+                        </select>
                         <button onclick="toggleAddPlaceForm()" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-white hover:bg-sky-50 theme-accent-text text-xs font-semibold border theme-border transition">
                             <span>+ 장소 핀 추가</span>
                         </button>
@@ -271,7 +276,7 @@
 
                     <!-- 하단 빠른 장소 칩 리스트 -->
                     <div class="p-3.5 bg-white border-t theme-border">
-                        <div id="savedPlacesChipsLabel" class="text-[11px] font-bold text-slate-400 mb-2">저장된 장소 목록 (클릭 시 지도 이동)</div>
+                        <div id="savedPlacesChipsLabel" class="text-[11px] font-bold text-slate-400 mb-2">저장된 장소 목록 (37곳 · 클릭 시 지도 이동)</div>
                         <div id="savedPlacesChips" class="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto pr-1"></div>
                     </div>
                 </div>
@@ -281,7 +286,7 @@
                 <div>
                     <div class="flex flex-wrap items-center gap-2">
                         <h2 class="text-base sm:text-lg font-bold theme-title flex items-center gap-2">
-                            <svg class="w-5 h-5 theme-accent-text" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <svg class="w-5 h-5 theme-accent-text shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                             <span>일자별 여행 세부 일정 메모</span>
                         </h2>
                         <span id="filteredMemoBadge" class="hidden px-2.5 py-0.5 rounded-full theme-soft-bg theme-accent-text text-xs font-bold border theme-border"></span>
@@ -292,11 +297,11 @@
                 </div>
                 <div class="flex flex-wrap items-center gap-2 shrink-0 no-print">
                     <button id="addDayBtn" onclick="addItineraryDay()" class="hidden inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white hover:bg-sky-50 theme-accent-text text-sm font-semibold transition border theme-border shadow-2xs">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
                         <span>일차(Day) 추가</span>
                     </button>
                     <button id="toggleItineraryEditBtn" onclick="toggleItineraryEditMode()" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl theme-btn-primary text-sm font-semibold transition shadow-2xs">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path stroke-linecap="round" stroke-linejoin="round" d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path stroke-linecap="round" stroke-linejoin="round" d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
                         <span id="itineraryEditBtnText">일정 편집</span>
                     </button>
                 </div>
@@ -310,7 +315,7 @@
         <section id="flightCheckpoints" class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="bg-white rounded-2xl p-5 border theme-border shadow-2xs">
                 <div class="w-9 h-9 rounded-xl theme-soft-bg theme-accent-text flex items-center justify-center mb-3">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
                 </div>
                 <h3 class="font-bold theme-title text-sm mb-1">싱가포르 환승 (SQ8577 → SQ297)</h3>
                 <p class="text-xs text-slate-600 leading-relaxed">
@@ -320,7 +325,7 @@
 
             <div class="bg-white rounded-2xl p-5 border theme-border shadow-2xs">
                 <div class="w-9 h-9 rounded-xl theme-soft-bg theme-accent-text flex items-center justify-center mb-3">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
                 </div>
                 <h3 class="font-bold theme-title text-sm mb-1">오클랜드 1박 체류 (2/8 → 2/9)</h3>
                 <p class="text-xs text-slate-600 leading-relaxed">
@@ -330,7 +335,7 @@
 
             <div class="bg-white rounded-2xl p-5 border theme-border shadow-2xs">
                 <div class="w-9 h-9 rounded-xl theme-soft-bg theme-accent-text flex items-center justify-center mb-3">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="12" cy="12" r="2"></circle><path d="M6 12h.01M18 12h.01"></path></svg>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
                 </div>
                 <h3 class="font-bold theme-title text-sm mb-1">예약번호 RL5NUV (2/9 귀국편)</h3>
                 <p class="text-xs text-slate-600 leading-relaxed">
@@ -347,7 +352,7 @@
     </footer>
 
     <script>
-        // 기본 항공편 데이터 (1/30 출국 SQ8577 -> SQ297 -> 2/8 JQ298 -> 2/9 JQ150(RL5NUV) -> JQ53(RL5NUV))
+        // 기본 항공편 데이터
         const DEFAULT_FLIGHTS = [
             {
                 id: 'SQ8577',
@@ -446,131 +451,6 @@
             }
         ];
 
-        // 1/30 ~ 2/9 전체 여행 세부 일정 데이터
-        const DEFAULT_ITINERARY = [
-            {
-                id: 'day-1',
-                dayLabel: 'Day 1',
-                dateText: '1월 30일 (토)',
-                title: '인천 출발 → 싱가포르 경유 → 크라이스트처치행',
-                items: [
-                    { id: 'it-101', time: '08:30', duration: '2시간 55분', title: '인천공항 T1 도착 및 체크인·수하물 위탁 (예약번호: B7823C)', note: 'SQ8577 (11:25 출발) · 크라이스트처치까지 수하물 연결 확인' },
-                    { id: 'it-102', time: '17:10', duration: '2시간 40분', title: '싱가포르 창이공항 T1 도착 및 T3 환승 이동', note: '환승 대기 약 2시간 40분 · 스카이트레인 타고 T3 이동 및 식사' },
-                    { id: 'it-103', time: '19:50', duration: '9시간 50분', title: '싱가포르 출발 → 크라이스트처치행 (SQ297 · B7823C)', note: '기내 1박' }
-                ]
-            },
-            {
-                id: 'day-2',
-                dayLabel: 'Day 2',
-                dateText: '1월 31일 (일)',
-                title: '크라이스트처치 도착 · 애카로아 · 테카포 이동',
-                items: [
-                    { id: 'it-201', time: '10:40', duration: '1시간 30분', title: '크라이스트처치 공항(CHC) 도착 및 입국·렌터카 픽업', note: 'NZeTA, 여권, 국제운전면허증 준비' },
-                    { id: 'it-202', time: '오후', duration: '3시간', title: '리틀턴 항구 & 애카로아 비치 (펭귄 투어 / 돌고래 크루즈)', note: '프랑스풍 항구 마을 산책 및 점심 식사' },
-                    { id: 'it-203', time: '저녁', duration: '3시간 30분', title: '테카포 호수(Lake Tekapo) 이동 및 숙소 체크인', note: '숙박: 테카포 · 밤하늘 별 관측(다크스카이 보호구역)' }
-                ]
-            },
-            {
-                id: 'day-3',
-                dayLabel: 'Day 3',
-                dateText: '2월 1일 (월)',
-                title: '테카포 · 푸카키 호수 · 마운트쿡 후커밸리 트레킹',
-                items: [
-                    { id: 'it-301', time: '오전', duration: '1시간 30분', title: '테카포 호수 선한 목자의 교회 & 마운트 존(Mt. John) 전망대', note: '아스트로 카페에서 테카포 호수 전경 감상' },
-                    { id: 'it-302', time: '점심', duration: '1시간', title: '알파인 연어(High Country Salmon) & 푸카키 호수 전망대', note: '마운트쿡 알파인 연어 시식' },
-                    { id: 'it-303', time: '오후', duration: '3시간', title: '마운트쿡 후커밸리 트랙 (Hooker Valley Track)', note: '왕복 약 3시간 소요 · 편한 트레킹화 착용 · 숙박: 마운트쿡(또는 트와이젤)' }
-                ]
-            },
-            {
-                id: 'day-4',
-                dayLabel: 'Day 4',
-                dateText: '2월 2일 (화)',
-                title: '클레이 클리프 · 와나카 · 퀸스타운 이동',
-                items: [
-                    { id: 'it-401', time: '오전', duration: '2시간 30분', title: '클레이 클리프(Clay Cliffs) & 린디스 패스 드라이브 경유 와나카 이동', note: '남섬 대표 기암 절벽 및 고원 드라이브 코스 포토 스팟' },
-                    { id: 'it-402', time: '오후', duration: '3시간', title: '와나카 호수 & 와나카 비치 · Pembroke Patisserie', note: '와나카 시내 브런치 및 호수 산책' },
-                    { id: 'it-403', time: '저녁', duration: '1시간 15분', title: '카드로나(Cardrona) 경유 퀸스타운 도착 및 체크인', note: '숙박: 퀸스타운' }
-                ]
-            },
-            {
-                id: 'day-5',
-                dayLabel: 'Day 5',
-                dateText: '2월 3일 (수)',
-                title: '퀸스타운 · 글레노키 승마 & 스카이라인 루지',
-                items: [
-                    { id: 'it-501', time: '오전', duration: '3시간', title: '글레노키(Glenorchy) 드라이브 및 승마 체험', note: '반지의 제왕 촬영지 풍경 감상' },
-                    { id: 'it-502', time: '점심', duration: '1시간 30분', title: '퀸스타운 시내 퍼그버거(Fergburger) & 쿠키타임', note: '와카티푸 호숫가 피크닉' },
-                    { id: 'it-503', time: '오후', duration: '2시간 30분', title: '스카이라인 곤돌라 & 루지(Luge) 탑승', note: '봅스 피크 전망대에서 퀸스타운 파노라마 뷰 감상 · 숙박: 퀸스타운' }
-                ]
-            },
-            {
-                id: 'day-6',
-                dayLabel: 'Day 6',
-                dateText: '2월 4일 (목)',
-                title: '밀퍼드 사운드(Milford Sound) 종일 투어',
-                items: [
-                    { id: 'it-601', time: '오전', duration: '4시간', title: '퀸스타운 출발 → 테아나우 호수 · 거울호수 · 호머터널 경유', note: '왕복 이동 시간이 길어 일찍 출발 (투어 버스 또는 렌터카)' },
-                    { id: 'it-602', time: '점심', duration: '2시간', title: '밀퍼드 사운드 피오르드 크루즈 탑승', note: '마이터 피크, 보웬 폭포, 물개 서식지 관람' },
-                    { id: 'it-603', time: '저녁', duration: '4시간', title: '퀸스타운 복귀 및 저녁 식사', note: '숙박: 퀸스타운' }
-                ]
-            },
-            {
-                id: 'day-7',
-                dayLabel: 'Day 7',
-                dateText: '2월 5일 (금)',
-                title: '애로우타운 · 카와라우 번지 · 깁스턴 와이너리 · 크롬웰',
-                items: [
-                    { id: 'it-701', time: '오전', duration: '2시간', title: '애로우타운(Arrowtown) 금광 마을 산책 및 브런치', note: '아기자기한 상점가 및 애로우 강 산책' },
-                    { id: 'it-702', time: '오후', duration: '2시간 30분', title: '카와라우 다리(번지점프 구경) & 깁스턴 밸리 와이너리', note: '와인 테이스팅 및 점심' },
-                    { id: 'it-703', time: '늦은오후', duration: '1시간', title: '크롬웰(Cromwell) 과일가게(Jones Family Fruit Stall)', note: '신선한 체리·납작복숭아 및 리얼 과일 아이스크림 · 숙박: 퀸스타운' }
-                ]
-            },
-            {
-                id: 'day-8',
-                dayLabel: 'Day 8',
-                dateText: '2월 6일 (토)',
-                title: '퀸스타운 근교·자유 일정 (와카티푸 호수 & 액티비티)',
-                items: [
-                    { id: 'it-801', time: '오전', duration: '3시간 30분', title: 'TSS 언슬로우 증기선 & 월터 피크(Walter Peak) 농장 투어', note: '와카티푸 호수 유람 및 BBQ 런치' },
-                    { id: 'it-802', time: '오후', duration: '2시간', title: '퀸스타운 시내 카페 거리 및 Duck Island Ice Cream', note: '파타고니아 초콜릿·아이스크림 티타임' },
-                    { id: 'it-803', time: '저녁', duration: '2시간', title: '퀸스타운 시내 레스토랑 저녁 식사', note: '숙박: 퀸스타운' }
-                ]
-            },
-            {
-                id: 'day-9',
-                dayLabel: 'Day 9',
-                dateText: '2월 7일 (일)',
-                title: '퀸스타운 여유 일정 · 온센 핫풀 & 기념품 쇼핑',
-                items: [
-                    { id: 'it-901', time: '오전', duration: '2시간', title: '퀸스타운 가든 산책 및 시내 기념품 쇼핑', note: '마누카 꿀, 프로폴리스, 양모 제품 등 정리' },
-                    { id: 'it-902', time: '오후', duration: '1시간 30분', title: '온센 핫풀(Onsen Hot Pools) 프라이빗 온천', note: '숏오버 강 협곡 뷰 힐링 스파 (사전 예약 시간 확인)' },
-                    { id: 'it-903', time: '저녁', duration: '2시간', title: '퀸스타운 마지막 밤 저녁 식사 및 짐 패킹', note: '숙박: 퀸스타운' }
-                ]
-            },
-            {
-                id: 'day-10',
-                dayLabel: 'Day 10',
-                dateText: '2월 8일 (월)',
-                title: '퀸스타운 → 오클랜드 국내선 이동 및 1박',
-                items: [
-                    { id: 'it-1001', time: '오전', duration: '2시간', title: '퀸스타운 체크아웃 및 공항 이동 · 렌터카 반납', note: '15:30까지 퀸스타운 공항(ZQN) 도착 권장' },
-                    { id: 'it-1002', time: '17:30', duration: '1시간 50분', title: '퀸스타운 출발 → 오클랜드 도착 (JQ298 · 예약번호: VQYK2T)', note: '19:20 오클랜드 국내선 도착 후 수하물 수취' },
-                    { id: 'it-1003', time: '저녁', duration: '1시간', title: '오클랜드 숙소 체크인 및 저녁 식사', note: '다음날 아침 국제선(08:00) 탑승을 위해 공항 인근 또는 시내 숙박' }
-                ]
-            },
-            {
-                id: 'day-11',
-                dayLabel: 'Day 11',
-                dateText: '2월 9일 (화)',
-                title: '오클랜드 → 브리즈번 경유 → 인천 귀국',
-                items: [
-                    { id: 'it-1101', time: '05:30', duration: '2시간 30분', title: '오클랜드 국제선 청사 도착 및 수속 (예약번호: RL5NUV)', note: 'JQ150 (08:00 출발)' },
-                    { id: 'it-1102', time: '08:40', duration: '2시간 25분', title: '브리즈번 국제선 도착 및 환승 → JQ53 탑승 (11:05 출발)', note: '환승 대기 약 2시간 25분' },
-                    { id: 'it-1103', time: '19:55', duration: '9시간 50분', title: '인천국제공항 제1여객터미널(T1) 도착', note: '뉴질랜드 여행 종료' }
-                ]
-            }
-        ];
-
         // 권역 메타데이터
         const REGION_META = {
             all: { label: '전체 권역', color: '#2e668c' },
@@ -582,31 +462,8 @@
             westcoast: { label: '웨스트코스트', color: '#059669' }
         };
 
-        // 기본 저장 장소 데이터 (뉴질랜드 남섬 주요 포인트)
-        const DEFAULT_SAVED_PLACES = [
-            { id: 'pl-chc', name: '크라이스트처치 공항 (Christchurch Airport)', region: 'canterbury', lat: -43.4864, lng: 172.5369, note: '남섬 입국 및 렌터카 픽업' },
-            { id: 'pl-lyttelton', name: '리틀턴 항구 (Lyttelton Harbour)', region: 'canterbury', lat: -43.6050, lng: 172.7192, note: '크라이스트처치 근교 항구 마을' },
-            { id: 'pl-akaroa', name: '애카로아 비치 (Akaroa)', region: 'canterbury', lat: -43.8037, lng: 172.9683, note: '프랑스풍 항구 마을 · 돌고래·펭귄 투어' },
-            { id: 'pl-tekapo', name: '테카포 호수 · 선한 목자의 교회 (Lake Tekapo)', region: 'mtcook', lat: -44.0038, lng: 170.4825, note: '은하수 별 관측 & 선한 목자의 교회' },
-            { id: 'pl-mtjohn', name: '마운트 존 전망대 (Mt John Observatory)', region: 'mtcook', lat: -43.9856, lng: 170.4647, note: '아스트로 카페 & 테카포 호수 파노라마' },
-            { id: 'pl-salmon', name: '알파인 연어 (High Country Salmon)', region: 'mtcook', lat: -44.2738, lng: 170.1189, note: '푸카키 호수 인근 신선한 연어 맛집' },
-            { id: 'pl-pukaki', name: '푸카키 호수 전망대 (Lake Pukaki)', region: 'mtcook', lat: -44.1844, lng: 170.1436, note: '밀키블루 호수와 마운트쿡 조망' },
-            { id: 'pl-hooker', name: '마운트쿡 후커밸리 트랙 (Hooker Valley Track)', region: 'mtcook', lat: -43.7197, lng: 170.0931, note: '왕복 약 3시간 · 빙하 호수 트레킹' },
-            { id: 'pl-claycliffs', name: '클레이 클리프 (Clay Cliffs)', region: 'wanaka', lat: -44.4875, lng: 169.8658, note: '오마라마 인근 기암 절벽 포토 스팟' },
-            { id: 'pl-wanaka', name: '와나카 호수 & 와나카 트리 (Lake Wanaka)', region: 'wanaka', lat: -44.6961, lng: 169.1246, note: '와나카 비치 산책 & 브런치' },
-            { id: 'pl-cardrona', name: '카드로나 호텔 (Cardrona)', region: 'wanaka', lat: -44.8758, lng: 169.0044, note: '와나카-퀸스타운 고갯길 포토 스팟' },
-            { id: 'pl-glenorchy', name: '글레노키 (Glenorchy)', region: 'queenstown', lat: -44.8505, lng: 168.3879, note: '반지의 제왕 촬영지 · 승마 & 드라이브' },
-            { id: 'pl-skyline', name: '스카이라인 퀸스타운 & 루지 (Skyline Queenstown)', region: 'queenstown', lat: -45.0259, lng: 168.6531, note: '곤돌라 & 봅스 피크 루지 탑승' },
-            { id: 'pl-fergburger', name: '퍼그버거 & 퀸스타운 시내 (Fergburger)', region: 'queenstown', lat: -45.0317, lng: 168.6593, note: '퀸스타운 대표 수제버거 & 호숫가 피크닉' },
-            { id: 'pl-onsen', name: '온센 핫풀 (Onsen Hot Pools)', region: 'queenstown', lat: -44.9918, lng: 168.6708, note: '숏오버 강 협곡 뷰 프라이빗 온천' },
-            { id: 'pl-walterpeak', name: '월터 피크 농장 & TSS 언슬로우 (Walter Peak)', region: 'queenstown', lat: -45.0764, lng: 168.5986, note: '증기선 유람 및 BBQ 런치' },
-            { id: 'pl-arrowtown', name: '애로우타운 (Arrowtown)', region: 'queenstown', lat: -44.9416, lng: 168.8358, note: '아기자기한 금광 마을 & 브런치' },
-            { id: 'pl-kawarau', name: '카와라우 다리 & 깁스턴 와이너리 (Kawarau Bridge)', region: 'queenstown', lat: -45.0085, lng: 168.9001, note: '세계 최초 상업 번지점프대 & 와인 테이스팅' },
-            { id: 'pl-cromwell', name: '크롬웰 과일가게 (Jones Family Fruit Stall)', region: 'queenstown', lat: -45.0567, lng: 169.1812, note: '체리·납작복숭아 & 리얼 과일 아이스크림' },
-            { id: 'pl-teanau', name: '테아나우 호수 (Lake Te Anau)', region: 'fiordland', lat: -45.4145, lng: 167.7181, note: '밀퍼드 사운드 이동 중 휴식 포인트' },
-            { id: 'pl-milford', name: '밀퍼드 사운드 (Milford Sound)', region: 'fiordland', lat: -44.6716, lng: 167.9256, note: '피오르드 크루즈 & 마이터 피크' },
-            { id: 'pl-zqn', name: '퀸스타운 공항 (Queenstown Airport)', region: 'queenstown', lat: -45.0211, lng: 168.7392, note: '렌터카 반납 및 오클랜드행 국내선 탑승' }
-        ];
+        const DEFAULT_ITINERARY = [];
+        const DEFAULT_SAVED_PLACES = [];
 
         const STORAGE_FLIGHTS_KEY = 'nz_trip_flights_v7';
         const STORAGE_ITINERARY_KEY = 'nz_trip_itinerary_v7';
@@ -615,602 +472,793 @@
         /* === EXPORT_DATA_START === */
         const EXPORTED_SNAPSHOT = {
             flights: [
-    {
-        "id": "SQ8577",
-        "flightNo": "SQ 8577",
-        "airline": "싱가포르항공 (스쿠트항공 TR843 공동운항)",
-        "pnr": "B7823C",
-        "depDate": "1월 30일 (토)",
-        "arrDate": "1월 30일 (토)",
-        "depCode": "ICN",
-        "depCity": "인천 (T1)",
-        "depTime": "11:25",
-        "arrCode": "SIN",
-        "arrCity": "싱가포르 창이 (T1)",
-        "arrTime": "17:10",
-        "duration": "6시간 45분",
-        "badge": "출국 1구간",
-        "note": "1/30(토) 인천국제공항 제1여객터미널 출발 · 창이공항 T1 도착 후 T3 환승 (수하물 크라이스트처치까지 연결 확인)",
-        "layoverNext": "창이공항 환승 대기 약 2시간 40분 (T1 → T3 이동)",
-        "dateLocked": true
-    },
-    {
-        "id": "SQ297",
-        "flightNo": "SQ 297",
-        "airline": "싱가포르항공 (Singapore Airlines)",
-        "pnr": "B7823C",
-        "depDate": "1월 30일 (토)",
-        "arrDate": "1월 31일 (일) (+1일)",
-        "depCode": "SIN",
-        "depCity": "싱가포르 (T3)",
-        "depTime": "19:50",
-        "arrCode": "CHC",
-        "arrCity": "크라이스트처치",
-        "arrTime": "10:40",
-        "duration": "9시간 50분",
-        "badge": "출국 2구간 · 기내 1박",
-        "note": "1/31(일) 뉴질랜드 남섬 크라이스트처치(CHC) 도착 · 입국 심사 및 렌터카 픽업",
-        "layoverNext": "",
-        "dateLocked": true
-    },
-    {
-        "id": "JQ298",
-        "flightNo": "JQ 298",
-        "airline": "젯스타 항공 (Jetstar)",
-        "pnr": "VQYK2T",
-        "depDate": "2월 8일 (월)",
-        "arrDate": "2월 8일 (월)",
-        "depCode": "ZQN",
-        "depCity": "퀸스타운",
-        "depTime": "17:30",
-        "arrCode": "AKL",
-        "arrCity": "오클랜드 (국내선)",
-        "arrTime": "19:20",
-        "duration": "1시간 50분",
-        "badge": "뉴질랜드 국내선",
-        "note": "2/8(월) 오클랜드 국내선 청사 도착 후 수하물 수취 · 오클랜드 1박 숙박",
-        "layoverNext": "",
-        "dateLocked": true
-    },
-    {
-        "id": "JQ150",
-        "flightNo": "JQ 150",
-        "airline": "젯스타 항공 (Jetstar)",
-        "pnr": "RL5NUV",
-        "depDate": "2월 9일 (화)",
-        "arrDate": "2월 9일 (화)",
-        "depCode": "AKL",
-        "depCity": "오클랜드 (국제선)",
-        "depTime": "08:00",
-        "arrCode": "BNE",
-        "arrCity": "브리즈번 (국제선)",
-        "arrTime": "08:40",
-        "duration": "3시간 40분",
-        "badge": "귀국 1구간 · 국제선",
-        "note": "2/9(화) 오클랜드 국제선 청사 출발 (최소 2시간 30분 전 공항 도착 권장)",
-        "layoverNext": "브리즈번 국제선 환승 대기 약 2시간 25분 (동일 예약번호 RL5NUV)",
-        "dateLocked": true
-    },
-    {
-        "id": "JQ53",
-        "flightNo": "JQ 53",
-        "airline": "젯스타 항공 (Jetstar)",
-        "pnr": "RL5NUV",
-        "depDate": "2월 9일 (화)",
-        "arrDate": "2월 9일 (화)",
-        "depCode": "BNE",
-        "depCity": "브리즈번 (국제선)",
-        "depTime": "11:05",
-        "arrCode": "ICN",
-        "arrCity": "인천 (T1)",
-        "arrTime": "19:55",
-        "duration": "9시간 50분",
-        "badge": "귀국 2구간 · 최종 도착",
-        "note": "2/9(화) 인천국제공항 제1여객터미널(T1) 도착",
-        "layoverNext": "",
-        "dateLocked": true
-    }
-],
+                {
+                    "id": "SQ8577",
+                    "flightNo": "SQ 8577",
+                    "airline": "싱가포르항공 (스쿠트항공 TR843 공동운항)",
+                    "pnr": "B7823C",
+                    "depDate": "1월 30일 (토)",
+                    "arrDate": "1월 30일 (토)",
+                    "depCode": "ICN",
+                    "depCity": "인천 (T1)",
+                    "depTime": "11:25",
+                    "arrCode": "SIN",
+                    "arrCity": "싱가포르 창이 (T1)",
+                    "arrTime": "17:10",
+                    "duration": "6시간 45분",
+                    "badge": "출국 1구간",
+                    "note": "1/30(토) 인천국제공항 제1여객터미널 출발 · 창이공항 T1 도착 후 T3 환승 (수하물 크라이스트처치까지 연결 확인)",
+                    "layoverNext": "창이공항 환승 대기 약 2시간 40분 (T1 → T3 이동)",
+                    "dateLocked": true
+                },
+                {
+                    "id": "SQ297",
+                    "flightNo": "SQ 297",
+                    "airline": "싱가포르항공 (Singapore Airlines)",
+                    "pnr": "B7823C",
+                    "depDate": "1월 30일 (토)",
+                    "arrDate": "1월 31일 (일) (+1일)",
+                    "depCode": "SIN",
+                    "depCity": "싱가포르 (T3)",
+                    "depTime": "19:50",
+                    "arrCode": "CHC",
+                    "arrCity": "크라이스트처치",
+                    "arrTime": "10:40",
+                    "duration": "9시간 50분",
+                    "badge": "출국 2구간 · 기내 1박",
+                    "note": "1/31(일) 뉴질랜드 남섬 크라이스트처치(CHC) 도착 · 입국 심사 및 렌터카 픽업",
+                    "layoverNext": "",
+                    "dateLocked": true
+                },
+                {
+                    "id": "JQ298",
+                    "flightNo": "JQ 298",
+                    "airline": "젯스타 항공 (Jetstar)",
+                    "pnr": "VQYK2T",
+                    "depDate": "2월 8일 (월)",
+                    "arrDate": "2월 8일 (월)",
+                    "depCode": "ZQN",
+                    "depCity": "퀸스타운",
+                    "depTime": "17:30",
+                    "arrCode": "AKL",
+                    "arrCity": "오클랜드 (국내선)",
+                    "arrTime": "19:20",
+                    "duration": "1시간 50분",
+                    "badge": "뉴질랜드 국내선",
+                    "note": "2/8(월) 오클랜드 국내선 청사 도착 후 수하물 수취 · 오클랜드 1박 숙박",
+                    "layoverNext": "",
+                    "dateLocked": true
+                },
+                {
+                    "id": "JQ150",
+                    "flightNo": "JQ 150",
+                    "airline": "젯스타 항공 (Jetstar)",
+                    "pnr": "RL5NUV",
+                    "depDate": "2월 9일 (화)",
+                    "arrDate": "2월 9일 (화)",
+                    "depCode": "AKL",
+                    "depCity": "오클랜드 (국제선)",
+                    "depTime": "08:00",
+                    "arrCode": "BNE",
+                    "arrCity": "브리즈번 (국제선)",
+                    "arrTime": "08:40",
+                    "duration": "3시간 40분",
+                    "badge": "귀국 1구간 · 국제선",
+                    "note": "2/9(화) 오클랜드 국제선 청사 출발 (최소 2시간 30분 전 공항 도착 권장)",
+                    "layoverNext": "브리즈번 국제선 환승 대기 약 2시간 25분 (동일 예약번호 RL5NUV)",
+                    "dateLocked": true
+                },
+                {
+                    "id": "JQ53",
+                    "flightNo": "JQ 53",
+                    "airline": "젯스타 항공 (Jetstar)",
+                    "pnr": "RL5NUV",
+                    "depDate": "2월 9일 (화)",
+                    "arrDate": "2월 9일 (화)",
+                    "depCode": "BNE",
+                    "depCity": "브리즈번 (국제선)",
+                    "depTime": "11:05",
+                    "arrCode": "ICN",
+                    "arrCity": "인천 (T1)",
+                    "arrTime": "19:55",
+                    "duration": "9시간 50분",
+                    "badge": "귀국 2구간 · 최종 도착",
+                    "note": "2/9(화) 인천국제공항 제1여객터미널(T1) 도착",
+                    "layoverNext": "",
+                    "dateLocked": true
+                }
+            ],
             itineraryDays: [
-    {
-        "id": "day-1",
-        "dayLabel": "Day 1",
-        "dateText": "1월 30일 (토)",
-        "title": "인천 출발 → 싱가포르 경유 → 크라이스트처치행",
-        "items": [
-            {
-                "id": "it-101",
-                "time": "08:30",
-                "duration": "2시간 55분",
-                "title": "인천공항 T1 도착 및 체크인·수하물 위탁 (예약번호: B7823C)",
-                "note": "SQ8577 (11:25 출발) · 크라이스트처치까지 수하물 연결 확인"
-            },
-            {
-                "id": "it-102",
-                "time": "17:10",
-                "duration": "2시간 40분",
-                "title": "싱가포르 창이공항 T1 도착 및 T3 환승 이동",
-                "note": "환승 대기 약 2시간 40분 · 스카이트레인 타고 T3 이동 및 식사"
-            },
-            {
-                "id": "it-103",
-                "time": "19:50",
-                "duration": "9시간 50분",
-                "title": "싱가포르 출발 → 크라이스트처치행 (SQ297 · B7823C)",
-                "note": "기내 1박"
-            }
-        ]
-    },
-    {
-        "id": "day-2",
-        "dayLabel": "Day 2",
-        "dateText": "1월 31일 (일)",
-        "title": "크라이스트처치 도착 · 애카로아 · 테카포 이동",
-        "items": [
-            {
-                "id": "it-201",
-                "time": "10:40",
-                "duration": "1시간 30분",
-                "title": "크라이스트처치 공항(CHC) 도착 및 입국·렌터카 픽업",
-                "note": "NZeTA, 여권, 국제운전면허증 준비"
-            },
-            {
-                "id": "it-202",
-                "time": "오후",
-                "duration": "3시간",
-                "title": "리틀턴 항구 & 애카로아 비치 (펭귄 투어 / 돌고래 크루즈)",
-                "note": "프랑스풍 항구 마을 산책 및 점심 식사"
-            },
-            {
-                "id": "it-203",
-                "time": "저녁",
-                "duration": "3시간 30분",
-                "title": "테카포 호수(Lake Tekapo) 이동 및 숙소 체크인",
-                "note": "숙박: 테카포 · 밤하늘 별 관측(다크스카이 보호구역)"
-            }
-        ]
-    },
-    {
-        "id": "day-3",
-        "dayLabel": "Day 3",
-        "dateText": "2월 1일 (월)",
-        "title": "테카포 · 푸카키 호수 · 마운트쿡 후커밸리 트레킹",
-        "items": [
-            {
-                "id": "it-301",
-                "time": "오전",
-                "duration": "1시간 30분",
-                "title": "테카포 호수 선한 목자의 교회 & 마운트 존(Mt. John) 전망대",
-                "note": "아스트로 카페에서 테카포 호수 전경 감상"
-            },
-            {
-                "id": "it-302",
-                "time": "점심",
-                "duration": "1시간",
-                "title": "알파인 연어(High Country Salmon) & 푸카키 호수 전망대",
-                "note": "마운트쿡 알파인 연어 시식"
-            },
-            {
-                "id": "it-303",
-                "time": "오후",
-                "duration": "3시간",
-                "title": "마운트쿡 후커밸리 트랙 (Hooker Valley Track)",
-                "note": "왕복 약 3시간 소요 · 편한 트레킹화 착용 · 숙박: 마운트쿡(또는 트와이젤)"
-            }
-        ]
-    },
-    {
-        "id": "day-4",
-        "dayLabel": "Day 4",
-        "dateText": "2월 2일 (화)",
-        "title": "클레이 클리프 · 와나카 · 퀸스타운 이동",
-        "items": [
-            {
-                "id": "it-401",
-                "time": "오전",
-                "duration": "2시간 30분",
-                "title": "클레이 클리프(Clay Cliffs) & 린디스 패스 드라이브 경유 와나카 이동",
-                "note": "남섬 대표 기암 절벽 및 고원 드라이브 코스 포토 스팟"
-            },
-            {
-                "id": "it-402",
-                "time": "오후",
-                "duration": "3시간",
-                "title": "와나카 호수 & 와나카 비치 · Pembroke Patisserie",
-                "note": "와나카 시내 브런치 및 호수 산책"
-            },
-            {
-                "id": "it-403",
-                "time": "저녁",
-                "duration": "1시간 15분",
-                "title": "카드로나(Cardrona) 경유 퀸스타운 도착 및 체크인",
-                "note": "숙박: 퀸스타운"
-            }
-        ]
-    },
-    {
-        "id": "day-5",
-        "dayLabel": "Day 5",
-        "dateText": "2월 3일 (수)",
-        "title": "퀸스타운 · 글레노키 승마 & 스카이라인 루지",
-        "items": [
-            {
-                "id": "it-501",
-                "time": "오전",
-                "duration": "3시간",
-                "title": "글레노키(Glenorchy) 드라이브 및 승마 체험",
-                "note": "반지의 제왕 촬영지 풍경 감상"
-            },
-            {
-                "id": "it-502",
-                "time": "점심",
-                "duration": "1시간 30분",
-                "title": "퀸스타운 시내 퍼그버거(Fergburger) & 쿠키타임",
-                "note": "와카티푸 호숫가 피크닉"
-            },
-            {
-                "id": "it-503",
-                "time": "오후",
-                "duration": "2시간 30분",
-                "title": "스카이라인 곤돌라 & 루지(Luge) 탑승",
-                "note": "봅스 피크 전망대에서 퀸스타운 파노라마 뷰 감상 · 숙박: 퀸스타운"
-            }
-        ]
-    },
-    {
-        "id": "day-6",
-        "dayLabel": "Day 6",
-        "dateText": "2월 4일 (목)",
-        "title": "밀퍼드 사운드(Milford Sound) 종일 투어",
-        "items": [
-            {
-                "id": "it-601",
-                "time": "오전",
-                "duration": "4시간",
-                "title": "퀸스타운 출발 → 테아나우 호수 · 거울호수 · 호머터널 경유",
-                "note": "왕복 이동 시간이 길어 일찍 출발 (투어 버스 또는 렌터카)"
-            },
-            {
-                "id": "it-602",
-                "time": "점심",
-                "duration": "2시간",
-                "title": "밀퍼드 사운드 피오르드 크루즈 탑승",
-                "note": "마이터 피크, 보웬 폭포, 물개 서식지 관람"
-            },
-            {
-                "id": "it-603",
-                "time": "저녁",
-                "duration": "4시간",
-                "title": "퀸스타운 복귀 및 저녁 식사",
-                "note": "숙박: 퀸스타운"
-            }
-        ]
-    },
-    {
-        "id": "day-7",
-        "dayLabel": "Day 7",
-        "dateText": "2월 5일 (금)",
-        "title": "애로우타운 · 카와라우 번지 · 깁스턴 와이너리 · 크롬웰",
-        "items": [
-            {
-                "id": "it-701",
-                "time": "오전",
-                "duration": "2시간",
-                "title": "애로우타운(Arrowtown) 금광 마을 산책 및 브런치",
-                "note": "아기자기한 상점가 및 애로우 강 산책"
-            },
-            {
-                "id": "it-702",
-                "time": "오후",
-                "duration": "2시간 30분",
-                "title": "카와라우 다리(번지점프 구경) & 깁스턴 밸리 와이너리",
-                "note": "와인 테이스팅 및 점심"
-            },
-            {
-                "id": "it-703",
-                "time": "늦은오후",
-                "duration": "1시간",
-                "title": "크롬웰(Cromwell) 과일가게(Jones Family Fruit Stall)",
-                "note": "신선한 체리·납작복숭아 및 리얼 과일 아이스크림 · 숙박: 퀸스타운"
-            }
-        ]
-    },
-    {
-        "id": "day-8",
-        "dayLabel": "Day 8",
-        "dateText": "2월 6일 (토)",
-        "title": "퀸스타운 근교·자유 일정 (와카티푸 호수 & 액티비티)",
-        "items": [
-            {
-                "id": "it-801",
-                "time": "오전",
-                "duration": "3시간 30분",
-                "title": "TSS 언슬로우 증기선 & 월터 피크(Walter Peak) 농장 투어",
-                "note": "와카티푸 호수 유람 및 BBQ 런치"
-            },
-            {
-                "id": "it-802",
-                "time": "오후",
-                "duration": "2시간",
-                "title": "퀸스타운 시내 카페 거리 및 Duck Island Ice Cream",
-                "note": "파타고니아 초콜릿·아이스크림 티타임"
-            },
-            {
-                "id": "it-803",
-                "time": "저녁",
-                "duration": "2시간",
-                "title": "퀸스타운 시내 레스토랑 저녁 식사",
-                "note": "숙박: 퀸스타운"
-            }
-        ]
-    },
-    {
-        "id": "day-9",
-        "dayLabel": "Day 9",
-        "dateText": "2월 7일 (일)",
-        "title": "퀸스타운 여유 일정 · 온센 핫풀 & 기념품 쇼핑",
-        "items": [
-            {
-                "id": "it-901",
-                "time": "오전",
-                "duration": "2시간",
-                "title": "퀸스타운 가든 산책 및 시내 기념품 쇼핑",
-                "note": "마누카 꿀, 프로폴리스, 양모 제품 등 정리"
-            },
-            {
-                "id": "it-902",
-                "time": "오후",
-                "duration": "1시간 30분",
-                "title": "온센 핫풀(Onsen Hot Pools) 프라이빗 온천",
-                "note": "숏오버 강 협곡 뷰 힐링 스파 (사전 예약 시간 확인)"
-            },
-            {
-                "id": "it-903",
-                "time": "저녁",
-                "duration": "2시간",
-                "title": "퀸스타운 마지막 밤 저녁 식사 및 짐 패킹",
-                "note": "숙박: 퀸스타운"
-            }
-        ]
-    },
-    {
-        "id": "day-10",
-        "dayLabel": "Day 10",
-        "dateText": "2월 8일 (월)",
-        "title": "퀸스타운 → 오클랜드 국내선 이동 및 1박",
-        "items": [
-            {
-                "id": "it-1001",
-                "time": "오전",
-                "duration": "2시간",
-                "title": "퀸스타운 체크아웃 및 공항 이동 · 렌터카 반납",
-                "note": "15:30까지 퀸스타운 공항(ZQN) 도착 권장"
-            },
-            {
-                "id": "it-1002",
-                "time": "17:30",
-                "duration": "1시간 50분",
-                "title": "퀸스타운 출발 → 오클랜드 도착 (JQ298 · 예약번호: VQYK2T)",
-                "note": "19:20 오클랜드 국내선 도착 후 수하물 수취"
-            },
-            {
-                "id": "it-1003",
-                "time": "저녁",
-                "duration": "1시간",
-                "title": "오클랜드 숙소 체크인 및 저녁 식사",
-                "note": "다음날 아침 국제선(08:00) 탑승을 위해 공항 인근 또는 시내 숙박"
-            }
-        ]
-    },
-    {
-        "id": "day-11",
-        "dayLabel": "Day 11",
-        "dateText": "2월 9일 (화)",
-        "title": "오클랜드 → 브리즈번 경유 → 인천 귀국",
-        "items": [
-            {
-                "id": "it-1101",
-                "time": "05:30",
-                "duration": "2시간 30분",
-                "title": "오클랜드 국제선 청사 도착 및 수속 (예약번호: RL5NUV)",
-                "note": "JQ150 (08:00 출발)"
-            },
-            {
-                "id": "it-1102",
-                "time": "08:40",
-                "duration": "2시간 25분",
-                "title": "브리즈번 국제선 도착 및 환승 → JQ53 탑승 (11:05 출발)",
-                "note": "환승 대기 약 2시간 25분"
-            },
-            {
-                "id": "it-1103",
-                "time": "19:55",
-                "duration": "9시간 50분",
-                "title": "인천국제공항 제1여객터미널(T1) 도착",
-                "note": "뉴질랜드 여행 종료"
-            }
-        ]
-    }
-],
+                {
+                    "id": "day-2",
+                    "dayLabel": "Day 1",
+                    "dateText": "1월 31일 (일)",
+                    "title": "크라이스트처치 도착",
+                    "items": [
+                        {
+                            "id": "it-1797243448616",
+                            "time": "10:40",
+                            "duration": "",
+                            "title": "크라이스트처치 국제공항 도착 및 입국",
+                            "note": "NZeTA, 여권"
+                        },
+                        {
+                            "id": "it-1797013797562",
+                            "time": "-",
+                            "title": "점심",
+                            "note": ""
+                        },
+                        {
+                            "id": "it-1797242769849",
+                            "time": "14:00",
+                            "duration": "차량 15분",
+                            "title": "크라이스트 시티 호텔 체크인",
+                            "note": "크라이스트 시티 호텔"
+                        },
+                        {
+                            "id": "it-1797242879571",
+                            "time": "-",
+                            "duration": "도보 5분",
+                            "title": "리버사이드마켓",
+                            "note": ""
+                        },
+                        {
+                            "id": "it-1797243150901",
+                            "time": "-",
+                            "duration": "보도 15분",
+                            "title": "보타닉가든",
+                            "note": ""
+                        },
+                        {
+                            "id": "it-1797013972313",
+                            "time": "저녁",
+                            "title": "저녁",
+                            "note": ""
+                        },
+                        {
+                            "id": "it-1797013981703",
+                            "time": "-",
+                            "title": "휴식",
+                            "note": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "day-3",
+                    "dayLabel": "Day 2",
+                    "dateText": "2월 1일 (월)",
+                    "title": "마운트쿡 후커밸리 트레킹 · 푸카키 호수 · 테카포 호수",
+                    "items": [
+                        {
+                            "id": "it-1797250216788",
+                            "time": "10:00",
+                            "duration": " 차량 20분",
+                            "title": "렌터카 픽업",
+                            "note": "Mode Rentals - Christchurch · 국제운전면허증 준비"
+                        },
+                        {
+                            "id": "it-1797247351544",
+                            "time": "-",
+                            "duration": "",
+                            "title": "점심",
+                            "note": ""
+                        },
+                        {
+                            "id": "it-1797246113529",
+                            "time": "15:00",
+                            "duration": "차량 4시간",
+                            "title": "후커벨리 주차장",
+                            "note": "주차 요금 선불 or 갓길 주차"
+                        },
+                        {
+                            "id": "it-1797244539220",
+                            "time": "-",
+                            "duration": "왕복 약 3시간",
+                            "title": "마운트쿡 후커밸리 트랙 (Hooker Valley)",
+                            "note": "일몰 9시 쯤"
+                        },
+                        {
+                            "id": "it-1797245482896",
+                            "time": "19:00",
+                            "duration": "차량 50분",
+                            "title": "푸카키 호수 / 알파인 연어 (High Country Salmon)",
+                            "note": ""
+                        },
+                        {
+                            "id": "it-1797251031431",
+                            "time": "20:30",
+                            "duration": "차량 1시간",
+                            "title": "테카포 숙소 체크인",
+                            "note": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "day-4",
+                    "dayLabel": "Day 3",
+                    "dateText": "2월 2일 (화)",
+                    "title": "와나카 · 퀸스타운 이동",
+                    "items": [
+                        {
+                            "id": "it-1797253039730",
+                            "time": "10:00",
+                            "duration": "",
+                            "title": "테카포 숙소 체크아웃 / 와나카 이동",
+                            "note": ""
+                        },
+                        {
+                            "id": "it-1797248691359",
+                            "time": "점심",
+                            "duration": "차량 3시간",
+                            "title": "Pembroke Patisserie",
+                            "note": "크로와상 맛집"
+                        },
+                        {
+                            "id": "it-1797249179103",
+                            "time": "-",
+                            "duration": "",
+                            "title": "와나카 호수 & 와나카 트리 · 라벤더 팜",
+                            "note": "라벤더 팜 입장료 있음"
+                        },
+                        {
+                            "id": "it-1797250760421",
+                            "time": "오후",
+                            "duration": "차량 1시간 10분",
+                            "title": "퀸스타운 숙소 체크인",
+                            "note": "체크인 3시 이후 가능"
+                        }
+                    ]
+                },
+                {
+                    "id": "day-5",
+                    "dayLabel": "Day 4",
+                    "dateText": "2월 3일 (수)",
+                    "title": "퀸스타운 · 글레노키 승마 & 스카이라인 루지",
+                    "items": [
+                        {
+                            "id": "it-501",
+                            "time": "오전",
+                            "title": "글레노키(Glenorchy) 드라이브 및 승마 체험",
+                            "note": "반지의 제왕 촬영지 풍경 감상"
+                        },
+                        {
+                            "id": "it-502",
+                            "time": "점심",
+                            "title": "퀸스타운 시내 퍼그버거(Fergburger) & 쿠키타임",
+                            "note": "와카티푸 호숫가 피크닉"
+                        },
+                        {
+                            "id": "it-503",
+                            "time": "오후",
+                            "title": "스카이라인 곤돌라 & 루지(Luge) 탑승",
+                            "note": "봅스 피크 전망대에서 퀸스타운 파노라마 뷰 감상 · 숙박: 퀸스타운"
+                        }
+                    ]
+                },
+                {
+                    "id": "day-6",
+                    "dayLabel": "Day 5",
+                    "dateText": "2월 4일 (목)",
+                    "title": "밀포드사운드(Milford Sound) 종일 투어",
+                    "items": [
+                        {
+                            "id": "it-601",
+                            "time": "오전",
+                            "title": "퀸스타운 출발 → 테아나우 · 거울호수 · 호머터널 경유",
+                            "note": "왕복 이동 시간이 길어 일찍 출발 (투어 버스 또는 렌터카)"
+                        },
+                        {
+                            "id": "it-602",
+                            "time": "점심",
+                            "title": "밀포드사운드 피오르드 크루즈 탑승",
+                            "note": "마이터 피크, 보웬 폭포, 물개 서식지 관람"
+                        },
+                        {
+                            "id": "it-603",
+                            "time": "저녁",
+                            "title": "퀸스타운 복귀 및 저녁 식사",
+                            "note": "숙박: 퀸스타운"
+                        }
+                    ]
+                },
+                {
+                    "id": "day-7",
+                    "dayLabel": "Day 6",
+                    "dateText": "2월 5일 (금)",
+                    "title": "애로우타운 · 카와라우 번지 · 깁스턴 와이너리 · 크롬웰",
+                    "items": [
+                        {
+                            "id": "it-701",
+                            "time": "오전",
+                            "title": "애로우타운(Arrowtown) 금광 마을 산책 및 브런치",
+                            "note": "아기자기한 상점가 및 애로우 강 산책"
+                        },
+                        {
+                            "id": "it-702",
+                            "time": "오후",
+                            "title": "카와라우 다리(번지점프 구경) & 깁스턴 밸리 와이너리",
+                            "note": "와인 테이스팅 및 점심"
+                        },
+                        {
+                            "id": "it-703",
+                            "time": "늦은오후",
+                            "title": "크롬웰(Cromwell) 과일가게(Jones Family Fruit Stall)",
+                            "note": "신선한 체리·납작복숭아 및 리얼 과일 아이스크림 · 숙박: 퀸스타운"
+                        }
+                    ]
+                },
+                {
+                    "id": "day-8",
+                    "dayLabel": "Day 7",
+                    "dateText": "2월 6일 (토)",
+                    "title": "퀸스타운 근교·자유 일정 (와카티푸 호수 & 액티비티)",
+                    "items": [
+                        {
+                            "id": "it-801",
+                            "time": "오전",
+                            "title": "TSS 언슬로우 증기선 & 월터피크 농장 투어 (또는 젯보트)",
+                            "note": "와카티푸 호수 유람 및 BBQ 런치"
+                        },
+                        {
+                            "id": "it-802",
+                            "time": "오후",
+                            "title": "퀸스타운 시내 카페 거리 및 호숫가 산책",
+                            "note": "파타고니아 초콜릿·아이스크림 티타임"
+                        },
+                        {
+                            "id": "it-803",
+                            "time": "저녁",
+                            "title": "퀸스타운 시내 레스토랑 저녁 식사",
+                            "note": "숙박: 퀸스타운"
+                        }
+                    ]
+                },
+                {
+                    "id": "day-9",
+                    "dayLabel": "Day 8",
+                    "dateText": "2월 7일 (일)",
+                    "title": "퀸스타운 여유 일정 · 온센 핫풀 & 기념품 쇼핑",
+                    "items": [
+                        {
+                            "id": "it-901",
+                            "time": "오전",
+                            "title": "퀸스타운 가든 산책 및 시내 기념품 쇼핑",
+                            "note": "마누카 꿀, 프로폴리스, 양모 제품 등 정리"
+                        },
+                        {
+                            "id": "it-902",
+                            "time": "오후",
+                            "title": "온센 핫풀(Onsen Hot Pools) 프라이빗 온천",
+                            "note": "숏오버 강 협곡 뷰 힐링 스파 (사전 예약 시간 확인)"
+                        },
+                        {
+                            "id": "it-903",
+                            "time": "저녁",
+                            "title": "퀸스타운 마지막 밤 저녁 식사 및 짐 패킹",
+                            "note": "숙박: 퀸스타운"
+                        }
+                    ]
+                },
+                {
+                    "id": "day-10",
+                    "dayLabel": "Day 9",
+                    "dateText": "2월 8일 (월)",
+                    "title": "퀸스타운 → 오클랜드 국내선 이동",
+                    "items": [
+                        {
+                            "id": "it-1797249576041",
+                            "time": "11:00",
+                            "duration": "",
+                            "title": "체크아웃",
+                            "note": ""
+                        },
+                        {
+                            "id": "it-1797250157316",
+                            "time": "13:00",
+                            "duration": "차량 15분",
+                            "title": "렌터카 반납",
+                            "note": "Mode Rentals - Queenstown"
+                        },
+                        {
+                            "id": "it-1797250342540",
+                            "time": "-",
+                            "duration": "차량 5분",
+                            "title": "퀸스타운 공항 이동",
+                            "note": "15:30까지 퀸스타운 공항(ZQN) 도착 권장"
+                        },
+                        {
+                            "id": "it-1002",
+                            "time": "17:30",
+                            "title": "퀸스타운 출발 → 오클랜드 도착 (JQ298 · 예약번호: VQYK2T)",
+                            "note": "19:20 오클랜드 국내선 도착 후 수하물 수취",
+                            "duration": "1시간 50분"
+                        },
+                        {
+                            "id": "it-1003",
+                            "time": "20:00",
+                            "title": "오클랜드 숙소 체크인 및 저녁 식사",
+                            "note": "다음날 아침 국제선(08:00) 탑승을 위해 공항 인근 또는 시내 숙박"
+                        }
+                    ]
+                },
+                {
+                    "id": "day-11",
+                    "dayLabel": "Day 10",
+                    "dateText": "2월 9일 (화)",
+                    "title": "오클랜드 → 브리즈번 경유 → 인천 귀국",
+                    "items": [
+                        {
+                            "id": "it-1101",
+                            "time": "05:30",
+                            "title": "오클랜드 국제선 청사 도착 및 수속 (예약번호: RL5NUV)",
+                            "note": "JQ150 (08:00 출발)"
+                        },
+                        {
+                            "id": "it-1102",
+                            "time": "08:40",
+                            "title": "브리즈번 국제선 도착 및 환승 → JQ53 탑승 (11:05 출발)",
+                            "note": "환승 대기 약 2시간 25분"
+                        },
+                        {
+                            "id": "it-1103",
+                            "time": "19:55",
+                            "title": "인천국제공항 제1여객터미널(T1) 도착",
+                            "note": "뉴질랜드 여행 종료"
+                        }
+                    ]
+                }
+            ],
             savedPlaces: [
-    {
-        "id": "pl-chc",
-        "name": "크라이스트처치 공항 (Christchurch Airport)",
-        "region": "canterbury",
-        "lat": -43.4864,
-        "lng": 172.5369,
-        "note": "남섬 입국 및 렌터카 픽업"
-    },
-    {
-        "id": "pl-lyttelton",
-        "name": "리틀턴 항구 (Lyttelton Harbour)",
-        "region": "canterbury",
-        "lat": -43.605,
-        "lng": 172.7192,
-        "note": "크라이스트처치 근교 항구 마을"
-    },
-    {
-        "id": "pl-akaroa",
-        "name": "애카로아 비치 (Akaroa)",
-        "region": "canterbury",
-        "lat": -43.8037,
-        "lng": 172.9683,
-        "note": "프랑스풍 항구 마을 · 돌고래·펭귄 투어"
-    },
-    {
-        "id": "pl-tekapo",
-        "name": "테카포 호수 · 선한 목자의 교회 (Lake Tekapo)",
-        "region": "mtcook",
-        "lat": -44.0038,
-        "lng": 170.4825,
-        "note": "은하수 별 관측 & 선한 목자의 교회"
-    },
-    {
-        "id": "pl-mtjohn",
-        "name": "마운트 존 전망대 (Mt John Observatory)",
-        "region": "mtcook",
-        "lat": -43.9856,
-        "lng": 170.4647,
-        "note": "아스트로 카페 & 테카포 호수 파노라마"
-    },
-    {
-        "id": "pl-salmon",
-        "name": "알파인 연어 (High Country Salmon)",
-        "region": "mtcook",
-        "lat": -44.2738,
-        "lng": 170.1189,
-        "note": "푸카키 호수 인근 신선한 연어 맛집"
-    },
-    {
-        "id": "pl-pukaki",
-        "name": "푸카키 호수 전망대 (Lake Pukaki)",
-        "region": "mtcook",
-        "lat": -44.1844,
-        "lng": 170.1436,
-        "note": "밀키블루 호수와 마운트쿡 조망"
-    },
-    {
-        "id": "pl-hooker",
-        "name": "마운트쿡 후커밸리 트랙 (Hooker Valley Track)",
-        "region": "mtcook",
-        "lat": -43.7197,
-        "lng": 170.0931,
-        "note": "왕복 약 3시간 · 빙하 호수 트레킹"
-    },
-    {
-        "id": "pl-claycliffs",
-        "name": "클레이 클리프 (Clay Cliffs)",
-        "region": "wanaka",
-        "lat": -44.4875,
-        "lng": 169.8658,
-        "note": "오마라마 인근 기암 절벽 포토 스팟"
-    },
-    {
-        "id": "pl-wanaka",
-        "name": "와나카 호수 & 와나카 트리 (Lake Wanaka)",
-        "region": "wanaka",
-        "lat": -44.6961,
-        "lng": 169.1246,
-        "note": "와나카 비치 산책 & 브런치"
-    },
-    {
-        "id": "pl-cardrona",
-        "name": "카드로나 호텔 (Cardrona)",
-        "region": "wanaka",
-        "lat": -44.8758,
-        "lng": 169.0044,
-        "note": "와나카-퀸스타운 고갯길 포토 스팟"
-    },
-    {
-        "id": "pl-glenorchy",
-        "name": "글레노키 (Glenorchy)",
-        "region": "queenstown",
-        "lat": -44.8505,
-        "lng": 168.3879,
-        "note": "반지의 제왕 촬영지 · 승마 & 드라이브"
-    },
-    {
-        "id": "pl-skyline",
-        "name": "스카이라인 퀸스타운 & 루지 (Skyline Queenstown)",
-        "region": "queenstown",
-        "lat": -45.0259,
-        "lng": 168.6531,
-        "note": "곤돌라 & 봅스 피크 루지 탑승"
-    },
-    {
-        "id": "pl-fergburger",
-        "name": "퍼그버거 & 퀸스타운 시내 (Fergburger)",
-        "region": "queenstown",
-        "lat": -45.0317,
-        "lng": 168.6593,
-        "note": "퀸스타운 대표 수제버거 & 호숫가 피크닉"
-    },
-    {
-        "id": "pl-onsen",
-        "name": "온센 핫풀 (Onsen Hot Pools)",
-        "region": "queenstown",
-        "lat": -44.9918,
-        "lng": 168.6708,
-        "note": "숏오버 강 협곡 뷰 프라이빗 온천"
-    },
-    {
-        "id": "pl-walterpeak",
-        "name": "월터 피크 농장 & TSS 언슬로우 (Walter Peak)",
-        "region": "queenstown",
-        "lat": -45.0764,
-        "lng": 168.5986,
-        "note": "증기선 유람 및 BBQ 런치"
-    },
-    {
-        "id": "pl-arrowtown",
-        "name": "애로우타운 (Arrowtown)",
-        "region": "queenstown",
-        "lat": -44.9416,
-        "lng": 168.8358,
-        "note": "아기자기한 금광 마을 & 브런치"
-    },
-    {
-        "id": "pl-kawarau",
-        "name": "카와라우 다리 & 깁스턴 와이너리 (Kawarau Bridge)",
-        "region": "queenstown",
-        "lat": -45.0085,
-        "lng": 168.9001,
-        "note": "세계 최초 상업 번지점프대 & 와인 테이스팅"
-    },
-    {
-        "id": "pl-cromwell",
-        "name": "크롬웰 과일가게 (Jones Family Fruit Stall)",
-        "region": "queenstown",
-        "lat": -45.0567,
-        "lng": 169.1812,
-        "note": "체리·납작복숭아 & 리얼 과일 아이스크림"
-    },
-    {
-        "id": "pl-teanau",
-        "name": "테아나우 호수 (Lake Te Anau)",
-        "region": "fiordland",
-        "lat": -45.4145,
-        "lng": 167.7181,
-        "note": "밀퍼드 사운드 이동 중 휴식 포인트"
-    },
-    {
-        "id": "pl-milford",
-        "name": "밀퍼드 사운드 (Milford Sound)",
-        "region": "fiordland",
-        "lat": -44.6716,
-        "lng": 167.9256,
-        "note": "피오르드 크루즈 & 마이터 피크"
-    },
-    {
-        "id": "pl-zqn",
-        "name": "퀸스타운 공항 (Queenstown Airport)",
-        "region": "queenstown",
-        "lat": -45.0211,
-        "lng": 168.7392,
-        "note": "렌터카 반납 및 오클랜드행 국내선 탑승"
-    }
-],
-            customDayRoutes: {}
+                {
+                    "id": "pl-1797251029458",
+                    "name": "테카포 숙소",
+                    "region": "mtcook",
+                    "lat": -44.095650419637,
+                    "lng": 170.827426701238,
+                    "note": "28 Denmark Street, Fairlie 7925 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=28%20Denmark%20Street%2C%20Fairlie%207925%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1797250703248",
+                    "name": "퀸스타운 숙소",
+                    "region": "queenstown",
+                    "lat": -45.005935581869,
+                    "lng": 168.769175693751,
+                    "note": "68 Tonis Terrace, Lower Shotover, Queenstown 9304 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=68%20Tonis%20Terrace%2C%20Lower%20Shotover%2C%20Queenstown%209304%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1797250338271",
+                    "name": "퀸스타운 공항",
+                    "region": "queenstown",
+                    "lat": -45.022149316818,
+                    "lng": 168.738372452095,
+                    "note": "Sir Henry Wigley Drive, Frankton, Queenstown 9300 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sir%20Henry%20Wigley%20Drive%2C%20Frankton%2C%20Queenstown%209300%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1797250205675",
+                    "name": "Mode Rentals - Christchurch",
+                    "region": "canterbury",
+                    "lat": -43.472570918255,
+                    "lng": 172.560450226329,
+                    "note": "11 Logistics Drive, Harewood, Christchurch 8051 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11%20Logistics%20Drive%2C%20Harewood%2C%20Christchurch%208051%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1797250154154",
+                    "name": "Mode Rentals - Queenstown",
+                    "region": "queenstown",
+                    "lat": -45.009028336503,
+                    "lng": 168.749507641769,
+                    "note": "1/26 Glenda Drive, Frankton, Queenstown 9300 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=1%2F26%20Glenda%20Drive%2C%20Frankton%2C%20Queenstown%209300%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1797249176179",
+                    "name": "라벤더 팜",
+                    "region": "wanaka",
+                    "lat": -44.7036160504,
+                    "lng": 169.185202740685,
+                    "note": "36 Morris Road, Wanaka, Wānaka 9382 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=36%20Morris%20Road%2C%20Wanaka%2C%20W%C4%81naka%209382%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1797246076857",
+                    "name": "후커벨리 주차장",
+                    "region": "mtcook",
+                    "lat": -43.71924803213149,
+                    "lng": 170.0935014167783,
+                    "note": "-43.71924803213149, 170.0935014167783",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=-43.71924803213149%2C%20170.0935014167783"
+                },
+                {
+                    "id": "pl-1797243398695",
+                    "name": "크라이스트처치 국제공항",
+                    "region": "canterbury",
+                    "lat": -43.48837172775,
+                    "lng": 172.54023047748,
+                    "note": "30 Durey Road, Harewood, Christchurch 8053 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=30%20Durey%20Road%2C%20Harewood%2C%20Christchurch%208053%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1797243146006",
+                    "name": "보타닉가든",
+                    "region": "canterbury",
+                    "lat": -43.529817808635,
+                    "lng": 172.62758019693,
+                    "note": "Rolleston Avenue, Christchurch Central City, Christchurch 8013 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rolleston%20Avenue%2C%20Christchurch%20Central%20City%2C%20Christchurch%208013%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1797242875051",
+                    "name": "리버사이드마켓",
+                    "region": "canterbury",
+                    "lat": -43.533947781443,
+                    "lng": 172.633791627658,
+                    "note": "96 Oxford Terrace, Christchurch Central City, Christchurch 8011 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=96%20Oxford%20Terrace%2C%20Christchurch%20Central%20City%2C%20Christchurch%208011%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1797242763713",
+                    "name": "크라이스트 시티 호텔",
+                    "region": "canterbury",
+                    "lat": -43.532412845424,
+                    "lng": 172.63638062991,
+                    "note": "699 Colombo Street, Christchurch Central City, Christchurch 8011 뉴질랜드",
+                    "mapUrl": "https://www.google.com/maps/search/?api=1&query=699%20Colombo%20Street%2C%20Christchurch%20Central%20City%2C%20Christchurch%208011%20%EB%89%B4%EC%A7%88%EB%9E%9C%EB%93%9C"
+                },
+                {
+                    "id": "pl-1",
+                    "name": "테카포 호수 (Lake Tekapo)",
+                    "region": "mtcook",
+                    "lat": -44.0047,
+                    "lng": 170.4771,
+                    "note": "밀키 블루 호수 & 별 관측 명소",
+                    "mapUrl": "https://maps.app.goo.gl/8kndQsDfJStcceyq5"
+                },
+                {
+                    "id": "pl-2",
+                    "name": "후커밸리 트랙 (Hooker Valley)",
+                    "region": "mtcook",
+                    "lat": -43.7192,
+                    "lng": 170.0964,
+                    "note": "마운트쿡 대표 빙하 호수 트레킹",
+                    "mapUrl": "https://maps.app.goo.gl/x6gjctM7wqfRpzYh9"
+                },
+                {
+                    "id": "pl-3",
+                    "name": "씰리 탄스 (Sealy Tarns)",
+                    "region": "mtcook",
+                    "lat": -43.7176,
+                    "lng": 170.0725,
+                    "note": "마운트쿡 계단 전망대 코스",
+                    "mapUrl": "https://maps.app.goo.gl/HqFd68tiCr4SHMqHA"
+                },
+                {
+                    "id": "pl-4",
+                    "name": "태즈먼 빙하 (Tasman Glacier)",
+                    "region": "mtcook",
+                    "lat": -43.6946,
+                    "lng": 170.1659,
+                    "note": "빙하 호수 조망 및 보트 투어",
+                    "mapUrl": "https://maps.app.goo.gl/8N2kc9b8HC6yfz5g6"
+                },
+                {
+                    "id": "pl-5",
+                    "name": "알파인 연어 (High Country Salmon)",
+                    "region": "mtcook",
+                    "lat": -44.2747,
+                    "lng": 170.0987,
+                    "note": "트위젤 인근 신선한 연어회 맛집",
+                    "mapUrl": "https://maps.app.goo.gl/isLEdLyXN98LnUYU6"
+                },
+                {
+                    "id": "pl-6",
+                    "name": "클레이 클리프 (Clay Cliffs)",
+                    "region": "mtcook",
+                    "lat": -44.4872,
+                    "lng": 169.8655,
+                    "note": "오마라마 기암 점토 절벽 지형",
+                    "mapUrl": "https://maps.app.goo.gl/DhiriPbZ93cW9sLYA"
+                },
+                {
+                    "id": "pl-7",
+                    "name": "와나카 호수 (Lake Wānaka)",
+                    "region": "wanaka",
+                    "lat": -44.6939,
+                    "lng": 169.1321,
+                    "note": "여유로운 호반 산책과 와나카 트리",
+                    "mapUrl": "https://maps.app.goo.gl/4F5jZdgK8N6tMeJTA"
+                },
+                {
+                    "id": "pl-8",
+                    "name": "와나카 비치 (Wānaka Beach)",
+                    "region": "wanaka",
+                    "lat": -44.6967,
+                    "lng": 169.1356,
+                    "note": "호수와 산맥이 어우러진 해변 산책로",
+                    "mapUrl": "https://maps.app.goo.gl/vNnV4Jt5jQfPoQQQA"
+                },
+                {
+                    "id": "pl-9",
+                    "name": "로이즈 피크 (Roys Peak)",
+                    "region": "wanaka",
+                    "lat": -44.6956,
+                    "lng": 169.0487,
+                    "note": "와나카 호수 파노라마 정상 트레킹",
+                    "mapUrl": "https://maps.app.goo.gl/fmYFuhKirMTJUYrf7"
+                },
+                {
+                    "id": "pl-10",
+                    "name": "Pembroke Patisserie",
+                    "region": "wanaka",
+                    "lat": -44.6778,
+                    "lng": 169.1764,
+                    "note": "알버트 타운 인기 페이스트리·브런치 카페",
+                    "mapUrl": "https://maps.app.goo.gl/LHtEqatTHkSoQHiRA"
+                },
+                {
+                    "id": "pl-12",
+                    "name": "퍼그버거 (Fergburger)",
+                    "region": "queenstown",
+                    "lat": -45.0317,
+                    "lng": 168.6593,
+                    "note": "퀸스타운 시내 대표 수제버거 맛집",
+                    "mapUrl": "https://maps.app.goo.gl/KyNYqoqBbRRQhcJY7"
+                },
+                {
+                    "id": "pl-13",
+                    "name": "글레노키 (Glenorchy)",
+                    "region": "queenstown",
+                    "lat": -44.8503,
+                    "lng": 168.3879,
+                    "note": "와카티푸 호수 북단 드라이브·승마 마을",
+                    "mapUrl": "https://maps.app.goo.gl/dbiqfHFMzyUZoeax8"
+                },
+                {
+                    "id": "pl-14",
+                    "name": "월터 피크 (Walter Peak)",
+                    "region": "queenstown",
+                    "lat": -45.0596,
+                    "lng": 168.5837,
+                    "note": "TSS 언슬로우 증기선 연계 고산 농장",
+                    "mapUrl": "https://maps.app.goo.gl/HH41n4GVBoNekNey5"
+                },
+                {
+                    "id": "pl-15",
+                    "name": "Duck Island Ice Cream",
+                    "region": "queenstown",
+                    "lat": -45.0312,
+                    "lng": 168.6615,
+                    "note": "개성 있는 수제 아이스크림 디저트",
+                    "mapUrl": "https://maps.app.goo.gl/bEktdKxCxtLizFXFA"
+                },
+                {
+                    "id": "pl-16",
+                    "name": "테아나우 호수 (Lake Te Anau)",
+                    "region": "fiordland",
+                    "lat": -45.4145,
+                    "lng": 167.7181,
+                    "note": "밀퍼드 사운드 관문 호반 마을",
+                    "mapUrl": "https://maps.app.goo.gl/388ZsooCFog8EHVe7"
+                },
+                {
+                    "id": "pl-17",
+                    "name": "밀퍼드 사운드 (Milford Sound)",
+                    "region": "fiordland",
+                    "lat": -44.6414,
+                    "lng": 167.8974,
+                    "note": "피오르드 협곡·폭포 크루즈 명소",
+                    "mapUrl": "https://maps.app.goo.gl/RCBCyg7LyHuGhFtN8"
+                },
+                {
+                    "id": "pl-18",
+                    "name": "더니든 (Dunedin)",
+                    "region": "fiordland",
+                    "lat": -45.8788,
+                    "lng": 170.5028,
+                    "note": "오타고 반도 & 스코틀랜드풍 역사 도시",
+                    "mapUrl": "https://maps.app.goo.gl/u4av1AbGLvLEKQ757"
+                },
+                {
+                    "id": "pl-19",
+                    "name": "블러프 (Bluff)",
+                    "region": "fiordland",
+                    "lat": -46.6003,
+                    "lng": 168.3422,
+                    "note": "뉴질랜드 남섬 최남단 항구 마을",
+                    "mapUrl": "https://maps.app.goo.gl/M1AY1K3fyeJMLboi9"
+                },
+                {
+                    "id": "pl-20",
+                    "name": "애카로아 비치 (Akaroa Beach)",
+                    "region": "canterbury",
+                    "lat": -43.8037,
+                    "lng": 172.9683,
+                    "note": "뱅크스 반도 프랑스풍 항구 마을 해변",
+                    "mapUrl": "https://maps.app.goo.gl/MbSEipHttMAM5Qm86"
+                },
+                {
+                    "id": "pl-21",
+                    "name": "아써스 패스 (Arthur's Pass)",
+                    "region": "canterbury",
+                    "lat": -42.9442,
+                    "lng": 171.5633,
+                    "note": "서던 알프스 횡단 산악 고개 마을",
+                    "mapUrl": "https://maps.app.goo.gl/YyEUoNxm7GWvF2Ze9"
+                },
+                {
+                    "id": "pl-22",
+                    "name": "카이코우라 (Kaikōura)",
+                    "region": "canterbury",
+                    "lat": -42.4008,
+                    "lng": 173.6814,
+                    "note": "고래·물개 투어와 동해안 드라이브",
+                    "mapUrl": "https://maps.app.goo.gl/QP9mUomXnAavyCgQ8"
+                },
+                {
+                    "id": "pl-23",
+                    "name": "아벨 타스만 국립공원",
+                    "region": "canterbury",
+                    "lat": -40.9167,
+                    "lng": 172.9667,
+                    "note": "남섬 북부 황금 해변 & 카약 국립공원",
+                    "mapUrl": "https://maps.app.goo.gl/H1C2fbaLCowqsbSc8"
+                },
+                {
+                    "id": "pl-24",
+                    "name": "프란츠요제프 빙하",
+                    "region": "westcoast",
+                    "lat": -43.4375,
+                    "lng": 170.1833,
+                    "note": "웨스트코스트 열대우림·빙하 계곡",
+                    "mapUrl": "https://maps.app.goo.gl/5NUSqcGg5xtLWmAW6"
+                },
+                {
+                    "id": "pl-25",
+                    "name": "하스트 (Haast)",
+                    "region": "westcoast",
+                    "lat": -43.8819,
+                    "lng": 169.0422,
+                    "note": "웨스트코스트와 내륙을 잇는 길목 마을",
+                    "mapUrl": "https://maps.app.goo.gl/HHgDAB9U3azDGnCf6"
+                },
+                {
+                    "id": "pl-26",
+                    "name": "하스트 패스 (Haast Pass)",
+                    "region": "westcoast",
+                    "lat": -44.1067,
+                    "lng": 169.3547,
+                    "note": "서해안과 와나카를 잇는 원시림 고개길",
+                    "mapUrl": "https://maps.app.goo.gl/xigEUVh7G9WL8GPr9"
+                },
+                {
+                    "id": "pl-27",
+                    "name": "블루 풀즈 (Blue Pools)",
+                    "region": "westcoast",
+                    "lat": -44.1619,
+                    "lng": 169.2775,
+                    "note": "하스트 패스 인근 맑고 푸른 계곡 산책로",
+                    "mapUrl": "https://maps.app.goo.gl/JpztFjQkrJZDoLe66"
+                }
+            ],
+            customDayRoutes: {
+                "day-3": [
+                    "pl-1797250205675",
+                    "pl-1",
+                    "pl-1797246076857",
+                    "pl-2",
+                    "pl-5"
+                ],
+                "day-4": [
+                    "pl-1797251029458",
+                    "pl-10",
+                    "pl-1797249176179",
+                    "pl-7",
+                    "pl-1797250703248"
+                ]
+            }
         };
         let flights = EXPORTED_SNAPSHOT.flights;
         let itineraryDays = EXPORTED_SNAPSHOT.itineraryDays;
@@ -1703,7 +1751,6 @@
             let lat = null;
             let lng = null;
 
-            // 혹시 위도, 경도 숫자를 직접 입력한 경우에도 호환 처리
             const coordParts = addressQuery.split(',').map(s => parseFloat(s.trim()));
             if (coordParts.length === 2 && !Number.isNaN(coordParts[0]) && !Number.isNaN(coordParts[1]) &&
                 Math.abs(coordParts[0]) <= 90 && Math.abs(coordParts[1]) <= 180) {
@@ -1715,7 +1762,6 @@
                     saveBtn.textContent = '검색 중...';
                 }
                 try {
-                    // 1순위: Esri World Geocoding Service (뉴질랜드 우선 검색)
                     const esriUrl = `https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=${encodeURIComponent(addressQuery)}&sourceCountry=NZL&maxLocations=1&f=json`;
                     const esriRes = await fetch(esriUrl);
                     if (esriRes.ok) {
@@ -1726,7 +1772,6 @@
                         }
                     }
 
-                    // 2순위: 국가 제한 없이 재검색 (오클랜드/싱가포르/브리즈번 등 포함)
                     if (lat === null || lng === null) {
                         const globalUrl = `https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=${encodeURIComponent(addressQuery)}&maxLocations=1&f=json`;
                         const globalRes = await fetch(globalUrl);
@@ -1739,7 +1784,6 @@
                         }
                     }
                 } catch (err) {
-                    // 네트워크 오류 시 아래 안내 메시지 처리
                 } finally {
                     if (saveBtn) {
                         saveBtn.disabled = false;
@@ -1841,7 +1885,7 @@
                 return `
                 <div class="flight-card bg-white rounded-2xl border theme-border shadow-2xs overflow-hidden fade-in">
                     <div class="h-1.5 w-full ${barClass}"></div>
-                    <div class="p-5 sm:p-6">
+                    <div class="p-4 sm:p-6">
                         <!-- 상단 메타 정보 -->
                         <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
                             <div class="flex flex-wrap items-center gap-2">
@@ -1861,7 +1905,7 @@
                         </div>
 
                         <!-- 출발 / 도착 메인 그리드 -->
-                        <div class="grid grid-cols-1 sm:grid-cols-11 items-center gap-4 py-2">
+                        <div class="grid grid-cols-1 sm:grid-cols-11 items-center gap-3 sm:gap-4 py-1 sm:py-2">
                             <!-- 출발 -->
                             <div class="sm:col-span-4 bg-slate-50/70 rounded-xl p-3.5 border border-slate-100">
                                 <div class="text-xs font-semibold theme-accent-text mb-1">
@@ -1879,7 +1923,7 @@
                             </div>
 
                             <!-- 중앙 비행 경로 아이콘 -->
-                            <div class="sm:col-span-3 flex flex-col items-center justify-center py-1">
+                            <div class="sm:col-span-3 flex flex-col items-center justify-center py-0.5 sm:py-1">
                                 <div class="flex items-center w-full gap-2 text-slate-300">
                                     <div class="h-px flex-1 bg-slate-200"></div>
                                     <div class="w-8 h-8 rounded-full theme-soft-bg theme-accent-text flex items-center justify-center border theme-border">
@@ -1920,8 +1964,8 @@
                 </div>
                 ${f.layoverNext ? `
                 <div class="flex items-center justify-center py-0.5">
-                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full theme-soft-bg border theme-border text-xs font-semibold theme-accent-text">
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full theme-soft-bg border theme-border text-xs font-semibold theme-accent-text text-center">
+                        <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
                         <span>${f.layoverNext}</span>
                     </div>
                 </div>` : ''}
@@ -1929,27 +1973,27 @@
             }).join('');
         }
 
-        // 요약 표 렌더링 (예약번호는 요약 표에만 표시)
+        // 요약 표 렌더링 (비고 칸이 세로로 길어지지 않도록 가로 넓게 배치)
         function renderTable() {
             const tbody = document.getElementById('tableBody');
             if (!tbody) return;
 
             tbody.innerHTML = flights.map((f, idx) => `
                 <tr class="hover:bg-sky-50/40 transition">
-                    <td class="py-3.5 px-4 align-top">
+                    <td class="py-3.5 px-4 align-top whitespace-nowrap">
                         <div class="font-bold text-xs theme-title">구간 ${idx + 1} · ${f.badge}</div>
                         ${f.pnr ? `<span class="inline-block mt-1 px-2 py-0.5 rounded theme-pnr-badge text-[11px] font-bold tracking-wide">예약번호: ${f.pnr}</span>` : ''}
                     </td>
-                    <td class="py-3.5 px-4 align-top">
+                    <td class="py-3.5 px-4 align-top whitespace-nowrap">
                         <div class="font-extrabold theme-title">${f.flightNo}</div>
                         <div class="text-xs text-slate-500 mt-0.5">${f.airline}</div>
                     </td>
-                    <td class="py-3.5 px-4 align-top">
+                    <td class="py-3.5 px-4 align-top whitespace-nowrap">
                         <div class="text-xs font-semibold theme-accent-text">${f.depDate}</div>
                         <div class="font-bold text-slate-900 mt-0.5">${f.depTime} <span class="text-xs theme-accent-text">${f.depCode}</span></div>
                         <div class="text-xs text-slate-500">${f.depCity}</div>
                     </td>
-                    <td class="py-3.5 px-4 align-top">
+                    <td class="py-3.5 px-4 align-top whitespace-nowrap">
                         <div class="text-xs font-semibold theme-accent-text">${f.arrDate}</div>
                         <div class="font-bold text-slate-900 mt-0.5">${f.arrTime} <span class="text-xs theme-accent-text">${f.arrCode}</span></div>
                         <div class="text-xs text-slate-500">${f.arrCity}</div>
@@ -1957,14 +2001,14 @@
                     <td class="py-3.5 px-4 align-top text-xs font-semibold text-slate-600 whitespace-nowrap">
                         ${f.duration}
                     </td>
-                    <td class="py-3.5 px-4 align-top text-xs text-slate-600 leading-relaxed max-w-xs">
+                    <td class="py-3.5 px-4 align-top text-xs text-slate-600 leading-relaxed min-w-[280px]">
                         ${f.note}
                     </td>
                 </tr>
             `).join('');
         }
 
-        // 여행 세부 일정 렌더링 (공책 가로 줄 노트 스타일 + 보기/편집 모드 + 지도 날짜 필터 연동)
+        // 여행 세부 일정 렌더링
         function renderItinerary() {
             const container = document.getElementById('itineraryContainer');
             const badge = document.getElementById('filteredMemoBadge');
@@ -1985,7 +2029,7 @@
             }
 
             container.innerHTML = visibleDays.map(({ day, dIdx }) => `
-                <div class="itinerary-card bg-white rounded-2xl border theme-border px-5 sm:px-7 py-5 shadow-2xs">
+                <div class="itinerary-card bg-white rounded-2xl border theme-border px-4 sm:px-7 py-4 sm:py-5 shadow-2xs">
                     <!-- 공책 상단 일차 헤더 -->
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 mb-1 border-b-2 theme-border"
                          ${isItineraryEditMode ? `ondragover="handleDayDragOver(event, ${dIdx})" ondragleave="handleDayDragLeave(event)" ondrop="handleDayDrop(event, ${dIdx})"` : ''}>
@@ -2013,7 +2057,7 @@
                                     ${day.dateText}
                                 </span>
                                 <span class="text-slate-300 hidden sm:inline">|</span>
-                                <h3 class="font-extrabold text-base theme-title">
+                                <h3 class="font-extrabold text-sm sm:text-base theme-title">
                                     ${day.title}
                                 </h3>
                             `}
@@ -2160,7 +2204,6 @@
             }
         }
 
-        // 일차(Day) 및 세부 일정 드래그 앤 드롭 상태 및 핸들러
         let dragState = null;
 
         function handleDayDragStart(e, dIdx) {
@@ -2281,7 +2324,6 @@
             renderItinerary();
         }
 
-        // 전체 일정 클립보드 복사 (iFrame 호환 execCommand 사용)
         function copySchedule() {
             const flightLines = flights.map((f, i) => {
                 const pnrStr = f.pnr ? ` [예약번호: ${f.pnr}]` : '';
@@ -2322,10 +2364,8 @@
             document.body.removeChild(tempTextarea);
         }
 
-        // 현재 수정된 항공·세부일정·장소핀·경로순서가 내장된 독립 HTML 파일 다운로드
         function exportUpdatedHtml() {
             try {
-                // 원본 DOM을 건드리지 않고 복제본에서 동적 생성 요소만 깨끗하게 초기화
                 const clonedDoc = document.documentElement.cloneNode(true);
 
                 const resetEl = (selector, inner = '') => {
@@ -2333,7 +2373,6 @@
                     if (el) el.innerHTML = inner;
                 };
 
-                // 탭 및 편집 UI를 기본 초기 상태로 복원 (수정본 파일을 열었을 때 정상 초기화되도록 보장)
                 const timelineEl = clonedDoc.querySelector('#timelineView');
                 const tableEl = clonedDoc.querySelector('#tableView');
                 const itineraryEl = clonedDoc.querySelector('#itineraryView');
@@ -2389,14 +2428,12 @@
                 const toastEl = clonedDoc.querySelector('#toastBox');
                 if (toastEl) toastEl.classList.add('hidden');
 
-                // Tailwind 런타임 생성 <style> 태그 제거 (새 파일 로드 시 Tailwind CDN이 깔끔하게 재성성)
                 clonedDoc.querySelectorAll('head style').forEach((styleEl, idx) => {
                     if (idx > 0) styleEl.remove();
                 });
 
                 let docHtml = '<!DOCTYPE html>\n' + clonedDoc.outerHTML;
 
-                // 정규식 오매칭 없이 주석 마커 구간만 안전하게 교체 (수정본에서는 내장된 최신 데이터를 기본값으로 사용)
                 const safeJson = (obj) => JSON.stringify(obj, null, 4).replace(/<\/script>/gi, '<\\/script>');
                 const exportedDataBlock = `/* === EXPORT_DATA_START === */
         const EXPORTED_SNAPSHOT = {
@@ -2440,5 +2477,5 @@
             renderItinerary();
         });
     </script>
-
-</body></html>
+</body>
+</html>
